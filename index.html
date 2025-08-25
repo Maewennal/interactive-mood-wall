@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Mood Wall</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<div class="container">
+  <h1>How are you feeling today?</h1>
+  
+  <div class="moods">
+    <button data-mood="joy" title="Joy">😊</button>
+    <button data-mood="stress" title="Stress">😰</button>
+    <button data-mood="sleepy" title="Sleepy">😴</button>
+    <button data-mood="excited" title="Excited">🤩</button>
+  </div>
+
+  <div class="feedback">
+    <p id="message">Select a mood to see your message!</p>
+    <p id="advice"></p>
+    <p id="streak"></p>
+  </div>
+
+  <div class="history">
+    <h2>Mood History</h2>
+    <ul id="historyList"></ul>
+  </div>
+
+  <div class="chart-container">
+    <h2>Last 7 Days Mood Chart</h2>
+    <canvas id="moodChart" width="400" height="150"></canvas>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+
+<footer>
+  <div class="footer-container">
+    <p>Made with ❤️ by Maewenn</p>
+    <div class="socials">
+      <a href="https://instagram.com/maewennallanic" target="_blank" title="Instagram">📸</a>
+      <a href="https://twitter.com/" target="_blank" title="Twitter">🐦</a>
+      <a href="https://www.linkedin.com/in/maewenn-allanic-alaux-6505b8269/" target="_blank" title="LinkedIn">💼</a>
+    </div>
+  </div>
+</footer>
+
+</html>
+ 
